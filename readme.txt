@@ -4,7 +4,7 @@ Donate link: https://ko-fi.com/neojp
 Tags: cache, performance, assets, optimization, developer-tools
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -72,6 +72,9 @@ If this plugin has helped you save time or improved your workflow, consider supp
 
 == Changelog ==
 
+= 1.0.2 =
+* Changed the author link to joan.dev.
+
 = 1.0.1 =
 * Set the minimum WordPress version with the header WordPress recognizes.
 * Tested up to WordPress 7.2.
@@ -85,7 +88,7 @@ If this plugin has helped you save time or improved your workflow, consider supp
 * This is the initial release of Asset Auto Cache Busting. No special upgrade steps are required.
 
 == Author ==
-This plugin is developed and maintained by **Joan Piedra** ([@neojp](https://profiles.wordpress.org/neojp/)). You can find more of my work at [https://joanpiedra.com/](https://joanpiedra.com/)
+This plugin is developed and maintained by **Joan Piedra** ([@neojp](https://profiles.wordpress.org/neojp/)). You can find more of my work at [https://joan.dev/](https://joan.dev/)
 
 == Sponsored by ==
 This plugin is proudly maintained and sponsored by [256bits.dev](https://256bits.dev/)
