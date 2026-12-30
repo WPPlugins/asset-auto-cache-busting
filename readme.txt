@@ -3,8 +3,8 @@ Contributors: neojp
 Donate link: https://ko-fi.com/neojp
 Tags: cache, performance, assets, optimization, developer-tools
 Requires at least: 6.0
-Tested up to: 7.0
-Stable tag: 1.0.0
+Tested up to: 7.2
+Stable tag: 1.0.1
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -70,11 +70,11 @@ Contributions are always welcome! Whether it’s a bug fix, documentation improv
 If this plugin has helped you save time or improved your workflow, consider supporting its development:
 [https://ko-fi.com/neojp](https://ko-fi.com/neojp)
 
-== Screenshots ==
-
-1. The plugin operates automatically in the background. No settings page is required; it simply works upon activation.
-
 == Changelog ==
+
+= 1.0.1 =
+* Set the minimum WordPress version with the header WordPress recognizes.
+* Tested up to WordPress 7.2.
 
 = 1.0.0 =
 * Initial release.
